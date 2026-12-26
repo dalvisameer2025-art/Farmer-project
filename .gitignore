@@ -1,0 +1,15 @@
+# Raw and processed datasets
+data/raw/
+data/clean/
+
+# DuckDB databases
+*.duckdb
+*.duckdb.wal
+
+# Python environments and cache
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Environment secrets
+.env
