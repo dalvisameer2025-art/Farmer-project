@@ -1,7 +1,3 @@
-# HarvestIQ – Design Document
-
-**Dry Chilli Trading Analytics for Sri Lakshmi Chilli Traders, Guntur**
-
 ## HarvestIQ – Design Document
 
 # Dry Chilli Trading Analytics for Sri Lakshmi Chilli Traders, Guntur
